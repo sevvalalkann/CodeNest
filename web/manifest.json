@@ -1,6 +1,6 @@
 {
-    "name": "quarl_lab",
-    "short_name": "quarl_lab",
+    "name": "codenest",
+    "short_name": "codenest",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
